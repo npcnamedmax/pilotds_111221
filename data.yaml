@@ -1,7 +1,8 @@
-train: ./train/images
-test: ./test/images
+train: ./tifftrainwithmass/images
+val: ./tifftestwithmass/images
 
 nc: 102
+channels: 4
 names:
   [
     "almonds",
